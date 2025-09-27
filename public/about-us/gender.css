@@ -1,0 +1,120 @@
+.ot-socials {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 200px; 
+}
+
+.ot-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+    margin-right: 5px; 
+}
+
+.ot-socials a:last-child {
+    margin-right: 0; 
+}
+
+.ot-socials a:hover {
+    background-color: #555; 
+}
+
+/* Icon styles */
+.ot-socials .fa {
+    font-size: 24px;
+}
+
+
+.ot-socials .fa-instagram {
+    background-color: #bc2a8d; 
+}
+
+.ot-socials .fa-tiktok {
+    background-color: #69c9d0; 
+}
+
+.ot-socials .fa-facebook {
+    background-color: #3b5998; 
+}
+
+.ot-socials .fa-telegram {
+    background-color: #0088cc; 
+}
+
+.ot-socials .fa-whatsapp {
+    background-color: #25D366;
+}
+
+
+@media (max-width: 768px) {
+    .ot-socials a {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+    .ot-socials .fa {
+        font-size: 20px;
+    }
+}
+
+
+
+body{
+    background: #ccc;
+}
+
+
+
+
+/* Styling the main footer */
+.main-footer {
+    background-color: #f8f9fa; /* Set background color */
+
+    color: #333; /* Set text color */
+}
+
+/* Styling the footer bottom section */
+.footer-bottom {
+    background-color: #343a40; /* Set background color */
+    color: #fff; /* Set text color */
+}
+
+/* Styling the copyright text */
+.footer-copyright {
+    font-size: 14px; /* Set font size */
+}
+
+/* Styling the footer navigation */
+.footer-nav ul {
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+.footer-nav ul li {
+    display: inline-block; /* Display list items horizontally */
+     /* Add spacing between list items */
+}
+
+.footer-nav ul li:first-child {
+    /* Remove margin for the first list item */
+}
+
+.footer-nav ul li a {
+    color: #fff; /* Set link color */
+    text-decoration: none; /* Remove underline */
+    font-size: 14px; /* Set font size */
+}
+
+.footer-nav ul li a:hover {
+    color: #ccc; /* Change link color on hover */
+}
